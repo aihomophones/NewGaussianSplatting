@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# CUDA / C++
+*.o
+*.a
+*.out
+*.ptx
+*.cubin
+*.fatbin
+
+# Data & Models
+*.ply
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.npy
+*.npz
+*.bin
+*.h5
+*.hdf5
+
+# Output / Results
+output/
+outputs/
+results/
+renders/
+images/
+videos/
+logs/
+runs/
+wandb/
+tensorboard/
+
+# Dataset
+data/
+datasets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude local settings (keep .claude/settings.json for superpowers)
+.claude/settings.local.json
